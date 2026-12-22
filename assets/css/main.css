@@ -685,12 +685,36 @@ h1, .hero-title {
 .cap-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  background: var(--bg);
+  background: var(--surface);
 }
 
 .cap-item {
   padding: 32px;
   border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  transition: background 0.15s ease;
+}
+
+.cap-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: transparent;
+  transition: background 0.18s ease;
+}
+
+.cap-item:hover {
+  background: #FAFBFD;
+}
+
+.cap-item:hover::before {
+  background: var(--accent);
 }
 
 .cap-item:last-child {
@@ -698,16 +722,16 @@ h1, .hero-title {
 }
 
 .cap-item h3 {
-  font-size: 16px;
+  font-size: 17.5px;
   font-weight: 700;
-  margin-bottom: 6px;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
 }
 
 .cap-item p {
-  font-size: 14px;
+  font-size: 14.5px;
   color: var(--ink-secondary);
-  line-height: 1.55;
+  line-height: 1.6;
 }
 
 /* About & Contact Split */
