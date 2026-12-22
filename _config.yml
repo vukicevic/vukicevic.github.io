@@ -19,16 +19,14 @@
 # in the templates via {{ site.myvariable }}.
 
 title: ODON Tech
-email: jobs@odon.tech
+email: office@odon.tech
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://odon.tech" # the base hostname & protocol for your site, e.g. http://example.com
 author: ""
-description: "PIB: 112048752 MB: 65836807"
+description: "AI System Integration & Local AI. PIB: 112048752 MB: 65836807"
 
 # Build settings
-theme: minima
-# plugins:
-#   - jekyll-feed
+# Custom layout in _layouts/default.html (no external theme needed)
 
 # Exclude from processing.
 # The following items will not be processed, by default.
